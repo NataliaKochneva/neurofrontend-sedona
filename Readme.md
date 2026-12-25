@@ -2,6 +2,7 @@
 
 * Студент: [Наталья]({{https://htmlacademy.ru/profile/id275889}}).
 * Наставник: `Неизвестно`.
+* Мой сайт: [Седона]({{https://nataliakochneva.github.io/neurofrontend-sedona/}})
 
 ---
 
