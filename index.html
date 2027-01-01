@@ -31,7 +31,7 @@
         </ul>
         <ul class="navigation__list navigation__list_user">
           <li class="navigation__item">
-            <button class="naigation__button">
+            <button class="navigation__button" type="button">
               <span class="visually-hidden">
                 Поиск
               </span>
@@ -39,12 +39,13 @@
             </button>
           </li>
           <li class="navigation__item">
-            <button class="naigation__button">
-              <span class="visually-hidden" alt="">
-                Избранное
+            <a class="navigation__button" href="#">
+              <span class="visually-hidden">
+                Избранное: 12 гостиниц
               </span>
-              <img src="icons/heart.svg" class="navigation__icon">
-            </button>
+              <span class="navigation__badge">12</span>
+              <img src="icons/heart.svg" class="navigation__icon" alt="">
+            </a>
           </li>
           <li class="navigation__item">
             <a class="button navigation__link" href="#">
@@ -126,7 +127,7 @@
         <h2 class="lead__title">
           Приезжайте в Седону отдохнуть в комфорте и уюте!
         </h2>
-        <p class="lead__text">
+        <p class="lead__description">
           Опытный персонал и качественное обслуживание!
         </p>
       </section>
@@ -137,9 +138,9 @@
             <h3 class="card__title">
               Жилье
             </h3>
-            <h3 class="card__description">
+            <p class="card__description">
               Рекомендуем пожить в настоящем мотеле, всё как в кино
-            </h3>
+            </p>
           </li>
           <li class="card">
             <h3 class="card__title">
@@ -163,10 +164,10 @@
         <h2 class="lead__title">
           Заинтересовались?
         </h2>
-        <p class="lead__text">
+        <p class="lead__description">
           Укажите предполагаемые даты поездки, и мы покажем вам лучшие предложения гостиниц в Седоне
         </p>
-        <button class="button lead__button">
+        <button class="button lead__button" type="button">
           Поиск гостиницы в седоне
         </button>
       </section>
@@ -182,8 +183,8 @@
         <form class="newsletter__form" method="post" action="#">
           <fieldset class="newsletter__fieldset">
             <div class="newsletter__field">
-              <label class="visually-hidden">Ваш e-mail</label>
-              <input class="newsletter__input" type="email" placeholder="Ваш e-mail">
+              <label class="visually-hidden" for="newsletter-email">Ваш e-mail</label>
+              <input class="newsletter__input" id="newsletter-email" name="email" type="email" placeholder="Ваш e-mail" required>
               <button class="newsletter__button button button--blue" type="submit">Подписаться</button>
             </div>
           </fieldset>
@@ -201,13 +202,13 @@
           </li>
           <li class="social-networks__item">
             <a class="social-networks__link" href="https://t.me/htmlacademy" target="_blank" rel="noopener noreferrer">
-              <span class="visually-hidden">Телеграмм</span>
+              <span class="visually-hidden">Телеграм</span>
               <img class="social-networks__image" src="icons/social-telegram.svg" alt="">
             </a>
           </li>
           <li class="social-networks__item">
             <a class="social-networks__link" href="https://www.youtube.com/user/htmlacademyru" target="_blank" rel="noopener noreferrer">
-              <span class="visually-hidden">Ютуд</span>
+              <span class="visually-hidden">Ютуб</span>
               <img class="social-networks__image" src="icons/social-youtube.svg" alt="">
             </a>
           </li>
@@ -215,10 +216,10 @@
         <a class="contacts__phone" href="tel:+78128121212">
           +7 (812) 812-12-12
         </a>
-        <a class="contacts__developer" href="https://htmlacademy.ru" target="_blank">
+        <a class="contacts__developer" href="https://htmlacademy.ru" target="_blank" rel="noopener noreferrer">
           <img class="footer-navigation__developer-icon" src="icons/logo-htmlacademy.svg" alt="Логотип HTMLAcademy">
         </a>
-      </nav>
+      </div>
     </footer>
   </body>
 </html>
