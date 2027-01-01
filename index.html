@@ -6,17 +6,18 @@
   </head>
   <body>
     <header class="page-header">
-      <nav class="naigation">
+      <nav class="navigation">
         <ul class="navigation__list">
           <li class="navigation__item">
             <a class="navigation__link" href="/">
-              <img class="navigation__logo" src="icons/logo.svg" alt="Логотип">
+              <img class="navigation__logo" src="icons/logo.svg" alt="Логотип города Седона">
             </a>
           </li>
           <li class="navigation__item">
             <a class="navigation__link" href="/">
               Главная
-            </li>
+            </a>
+          </li>
           <li class="navigation__item">
             <a class="navigation__link" href="about.html">
               О Седоне
@@ -34,21 +35,21 @@
               <span class="visually-hidden">
                 Поиск
               </span>
-              <img src="icons/search.svg" class="navigation__icon">
+              <img src="icons/search.svg" class="navigation__icon" alt="">
             </button>
           </li>
           <li class="navigation__item">
             <button class="naigation__button">
-              <span class="visually-hidden">
-                Поиск
+              <span class="visually-hidden" alt="">
+                Избранное
               </span>
               <img src="icons/heart.svg" class="navigation__icon">
             </button>
           </li>
           <li class="navigation__item">
-            <a class="button naigation__link" href="#">
+            <a class="button navigation__link" href="#">
               Хочу сюда
-            </button>
+            </a>
           </li>
         </ul>
       </nav>
@@ -58,7 +59,7 @@
         Седона - туристический городок в штате Аризоне
       </h1>
       <div class="index-hero">
-        <img class="index-hero__logo" src="icons/welcome-logo.svg">
+        <img class="index-hero__logo" src="icons/welcome-logo.svg" alt="">
       </div>
       <section class="lead">
         <h2 class="lead__title">
@@ -69,56 +70,52 @@
         </p>
       </section>
       <section class="advantages">
+        <h2 class="visually-hidden">Преимущества Седоны</h2>
         <ul class="advantages__list">
           <li class="card">
-            <p class="card__title">
+            <h3 class="card__title">
               Настоящий городок
-            </p>
-            <div class="card__divider"></div>
+            </h3>
             <p class="card__description">
               Седона — не аттракцион для туристов, там течёт своя жизнь
             </p>
             <picture class="card__picture">
-              <source srcset="images/city-of-sedona_2x.jpg">
+              <source srcset="images/city-of-sedona_2x.jpg 2x">
               <img class="card__image" src="images/city-of-sedona.jpg" width="800" height="385" alt="Город Седона">
             </picture>
           </li>
           <li class="card">
-            <p class="card__title">
+            <h3 class="card__title">
               Небольшая площадь
-            </p>
-            <div class="card__divider"></div>
+            </h3>
             <p class="card__description">
               Все достопримечательности находятся очень близко
             </p>
           </li>
           <li class="card">
-            <p class="card__title">
+            <h3 class="card__title">
               Красивая дорога
-            </p>
-            <div class="card__divider"></div>
+            </h3>
             <p class="card__description">
               Ехать в Седону из Лас-Вегаса совсем не скучно!
             </p>
           </li>
           <li class="card">
-            <p class="card__title">
+            <h3 class="card__title">
               Мало туристов
-            </p>
-            <div class="card__divider"></div>
+            </h3>
             <p class="card__description">
               Большинство едет в Гранд Каньон и толпится там
             </p>
           </li>
           <li class="card">
             <picture class="card__picture">
-              <source srcset="images/devils-bridge_2x.jpg">
+              <source srcset="images/devils-bridge_2x.jpg 2x">
               <img class="card__image" src="images/devils-bridge.jpg" width="800" height="385" alt="Мост дьявола">
             </picture>
-            <p class="card__title">
+            <h3 class="card__title">
               Там есть мост дьявола
-            </p>
-            <div class="card__divider"></div>
+            </h3>
             <p class="card__description">
               Да, по нему можно пройти! Если вы осмелитесь, разумеется
             </p>
@@ -137,31 +134,25 @@
         <h2 class="visually-hidden">Услуги и сервис</h2>
         <ul class="services__list">
           <li class="card">
-            <img class="card__icon" src="icons/house.svg" alt="Жилье">
-            <p class="card__title">
+            <h3 class="card__title">
               Жилье
-            </p>
-            <div class="card__divider"></div>
-            <p class="card__description">
-              Рекомендуем пожитьв настоящем мотеле, всё как в кино
-            </p>
+            </h3>
+            <h3 class="card__description">
+              Рекомендуем пожить в настоящем мотеле, всё как в кино
+            </h3>
           </li>
           <li class="card">
-            <img class="card__icon" src="icons/burger.svg" alt="Бургер">
-            <p class="card__title">
+            <h3 class="card__title">
               Еда
-            </p>
-            <div class="card__divider"></div>
+            </h3>
             <p class="card__description">
               Всегда заказывайте топовый фирменный бургер, вы не разочаруетесь!
             </p>
           </li>
           <li class="card">
-            <img class="card__icon" src="icons/house.svg" alt="Сувениры">
-            <p class="card__title">
+            <h3 class="card__title">
               Сувениры
-            </p>
-            <div class="card__divider"></div>
+            </h3>
             <p class="card__description">
               Не только китайского, но и настоящего местного производства!
             </p>
@@ -190,10 +181,11 @@
         </div>
         <form class="newsletter__form" method="post" action="#">
           <fieldset class="newsletter__fieldset">
-            <field class="newsletter__field">
+            <div class="newsletter__field">
+              <label class="visually-hidden">Ваш e-mail</label>
               <input class="newsletter__input" type="email" placeholder="Ваш e-mail">
-              <button class="newsletter__button button button--blue">Подписаться</button>
-            </field>
+              <button class="newsletter__button button button--blue" type="submit">Подписаться</button>
+            </div>
           </fieldset>
         </form>
       </section>
@@ -202,18 +194,21 @@
       <div class="contacts">
         <ul class="social-networks">
           <li class="social-networks__item">
-            <a class="social-networks__link" href="https://vk.com/htmlacademy" target="_blank">
-              <img class="social-networks__image" src="icons/social-telegram.svg">
+            <a class="social-networks__link" href="https://vk.com/htmlacademy" target="_blank" rel="noopener noreferrer">
+              <span class="visually-hidden">ВКонтакте</span>
+              <img class="social-networks__image" src="icons/social-vk.svg" alt="">
             </a>
           </li>
           <li class="social-networks__item">
-            <a class="social-networks__link" href="https://t.me/htmlacademy" target="_blank">
-              <img class="social-networks__image" src="icons/social-telegram.svg">
+            <a class="social-networks__link" href="https://t.me/htmlacademy" target="_blank" rel="noopener noreferrer">
+              <span class="visually-hidden">Телеграмм</span>
+              <img class="social-networks__image" src="icons/social-telegram.svg" alt="">
             </a>
           </li>
           <li class="social-networks__item">
-            <a class="social-networks__link" href="https://www.youtube.com/user/htmlacademyru" target="_blank">
-              <img class="social-networks__image" src="icons/social-youtube.svg">
+            <a class="social-networks__link" href="https://www.youtube.com/user/htmlacademyru" target="_blank" rel="noopener noreferrer">
+              <span class="visually-hidden">Ютуд</span>
+              <img class="social-networks__image" src="icons/social-youtube.svg" alt="">
             </a>
           </li>
         </ul>
